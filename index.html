@@ -1,24 +1,237 @@
-<!-- 
-HTML Template for Missions, delete and replace with mission HTML
--->
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-  <title>Gnius Club</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Playbook - Preescolar Sesión 12</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-
 <body>
-  <h1>
-    Playbook HTML Placeholder Template
-  </h1>
-  <p>
-    Replace with actual playbook code.
-  </p>
-  <script src="script.js"></script>
+<header>
+<h1><span class="book-icon">📋</span> <strong>Playbook Sesión 12 Kínder 1</strong></h1>
+<div class="header-widgets">
+<div class="timer-container">
+<span id="timer">⏱️ 00:00</span>
+<button id="startStop">Start</button>
+<button id="reset">Reset</button>
+</div>
+<div class="theme-toggle">
+<i class="fas fa-sun"></i>
+<label class="switch">
+<input type="checkbox" id="theme-toggle-input">
+<span class="slider round"></span>
+</label>
+<i class="fas fa-moon"></i>
+</div>
+</div>
+</header>
+<div class="main-container">
+<aside class="activity-list">
+<h2>Actividades</h2>
+<ul>
+<li><a href="#activity-0">📝</a></li>
+<li><a href="#activity-1">1</a></li>
+<li><a href="#activity-2">2</a></li>
+<li><a href="#activity-3">3</a></li>
+<li><a href="#activity-4">4</a></li>
+</ul>
+<div class="sidebar-info">
+<p>💡 Cada actividad está diseñada para ser lúdica y captar la atención de los más pequeños.</p>
+<p>⏱️ Los tiempos son una guía. Sé flexible y adáptate al ritmo del grupo.</p>
+</div>
+</aside>
+<main class="content">
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+<button id="toggle-dialogues">Mostrar todos los diálogos</button>
+<div class="activity-card" id="activity-0">
+<h2><span class="book-icon">📝</span> De un Vistazo: Misión: El Tren de Ayuda Solidaria en Nuestra Comunidad</h2>
+<p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para esta aventura de aprendizaje.</p>
+<div class="overview-table-container">
+<table>
+<thead>
+<tr>
+<th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+<th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<strong>Objetivos de Aprendizaje:</strong>
+<ul>
+<li>Integrar el Coding Express en un escenario comunitario.</li>
+<li>Programar un tren para que realice una tarea de "ayuda".</li>
+<li>Combinar la lógica de programación con la narrativa social.</li>
+</ul>
+<strong>Secuencia Didáctica de la Misión:</strong>
+<ul>
+<li>⚡ Actividad 1: Bienvenida y Calentamiento Cerebral</li>
+<li>⚡ Actividad 2: Planteamiento del Reto y Cuento</li>
+<li>⚡ Actividad 3: ¡Manos a la Obra! (Actividad Principal)</li>
+<li>⚡ Actividad 4: Puesta en Común y Cierre de la Misión</li>
+</ul>
+<strong>Entregable Clave:</strong>
+<ul>
+<li>Conexión colaborativa de vías para unir edificios comunitarios.</li>
+<li>Programación exitosa del tren para detenerse y "entregar" ayuda en el lugar indicado.</li>
+<li>Explicación clara del propósito de la programación del tren para una acción de ayuda.</li>
+</ul>
+</td>
+<td>
+<strong>Materiales Específicos:</strong>
+<ul>
+<li>Tren Coding Express y vías.</li>
+<li>Ladrillos de acción.</li>
+<li>Construcciones y figuras de las clases anteriores.</li>
+</ul>
+<strong>Preparación Previa para ESTA Sesión:</strong>
+<ol>
+<li><strong>Revisión de Materiales:</strong> Asegurar que todos los materiales estén completos, limpios y listos para ser repartidos. Verifica que el tren Coding Express tenga baterías.</li>
+<li><strong>Preparación del Espacio:</strong> Organizar el aula para facilitar la actividad en grupos pequeños. Puede ser en el suelo o en mesas amplias, asegurando espacio para que los niños puedan construir y el tren se mueva libremente. Ten a mano las construcciones y figuras de las clases anteriores, ya que serán la "ciudad".</li>
+<li><strong>Familiarización:</strong> Leer el playbook completo para entender el flujo narrativo, los diálogos y las transiciones. Ten clara la historia o el reto que se presentará, y cómo se relaciona con el concepto de "ayuda" comunitaria.</li>
+<li><strong>Diapositivas:</strong> Prepara las diapositivas para proyectar en los momentos indicados.</li>
+</ol>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="activity-card" id="activity-1">
+<h2>⚡ Actividad 1: ¡Rueda la Aventura! - El Tren de la Amistad ⏰ 5 minutos</h2>
+<p>¡Es hora de arrancar motores y prepararnos para una misión muy especial donde seremos ingenieros y ayudantes de nuestra comunidad!</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: ¡Bienvenidos, Pequeños Ingenieros de la Ayuda! ⏰ 3 min (Proyectar Diapositiva 1)</h3>
+<p>Recibe a los niños con entusiasmo y una gran sonrisa. Inicia la sesión planteando la necesidad de un sistema de transporte solidario en su ciudad imaginaria que han estado construyendo. Fomenta la participación desde el inicio.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Hola, mi equipo de ingenieros y exploradores fantásticos! ¡Qué emoción tenerlos listos para una misión increíble hoy! Recuerdan nuestra ciudad, esa que creamos con tanto cariño con todos esos edificios maravillosos, ¿verdad? ¡Es una ciudad fantástica! Pero saben, le hace falta algo superimportante para que todo funcione de maravilla y para que la ayuda llegue a todos lados... ¡Exacto! ¡Un sistema de transporte solidario! Imaginen que necesitamos llevar cosas importantes de un lugar a otro rápidamente. Hoy, nuestro amigo el Coding Express se va a transformar en el 'Exprés de la Amistad' o el 'Tren Tech for Good'. ¿Qué nombre les gusta más para nuestro tren de hoy? ¡Podemos decorarlo con pegatinas para que se vea súper especial y listo para su gran tarea! ¿Quién está listo para ayudar a nuestra ciudad?</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Conociendo a Nuestro Héroe Ferroviario ⏰ 2 min (Proyectar Diapositiva 2)</h3>
+<p>Introduce físicamente el tren Coding Express. Permite que los niños lo vean de cerca (sin manipularlo aún si es en grupos grandes). Haz preguntas sobre los trenes y cómo ayudan a la comunidad en la vida real.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Miren, aquí está nuestro protagonista de hoy! ¡Es el Coding Express! ¿Alguno de ustedes ha visto un tren de verdad? ¿Para qué sirven los trenes? Sí, ¡para transportar personas y cosas! Y hoy, nuestro tren va a transportar algo muy, muy importante: ¡ayuda para nuestra comunidad! Este tren es muy especial porque nosotros vamos a ser sus "cerebros" y le diremos qué hacer. ¡Es como magia, pero es programación! ¿Están listos para convertirlo en un tren de héroes?</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-2">
+<h2>⚡ Actividad 2: El Misterio de la Carga Perdida ⏰ 10 minutos</h2>
+<p>Es momento de descubrir el gran desafío de hoy: ¿cómo nuestro tren puede convertirse en un héroe de la comunidad?</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: ¡Brainstorming de Misiones de Ayuda! ⏰ 5 min (Proyectar Diapositiva 3)</h3>
+<p>Presenta el Coding Express como el 'Tren de Ayuda'. Fomenta una lluvia de ideas abierta sobre qué podría transportar el tren para ayudar a la comunidad. Anota sus ideas en la pizarra o en un rotafolio para que las vean.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Equipo, miren bien! Aquí tenemos a nuestro héroe del día: ¡el Coding Express! Pero hoy no es solo un tren, ¡es nuestro 'Tren de Ayuda'! Imaginen que nuestra ciudad necesita que algo muy importante llegue a un lugar lejano, o a un edificio específico. ¿Qué cosas creen que podría transportar nuestro tren para ayudar a los demás? Piensen en nuestra ciudad, ¿qué necesita? ¡Sí! ¿Medicinas al hospital, para que los que están malitos se pongan bien? ¡Qué buena idea! ¿O quizás libros a la escuela, para que todos los niños puedan leer y aprender un montón? ¡Me encanta esa idea! ¿O tal vez comida para los que tienen hambre? ¿O herramientas para los bomberos? ¡Ustedes son unos genios de la ayuda! ¡Vamos a pensar en muchas ideas!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Eligiendo Nuestra Primera Misión ⏰ 5 min (Proyectar Diapositiva 4)</h3>
+<p>Guía a los niños para que elijan una de las ideas de "ayuda" que el tren transportará. Ayúdales a visualizar el destino y la "carga" (simbolizada por un bloque LEGO). Esto les dará un objetivo claro para la actividad principal.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Wow, cuántas ideas geniales! Todas son misiones de ayuda muy importantes. Para nuestra primera misión de hoy, ¿cuál de estas les parece la más urgente o la más divertida para que nuestro tren la cumpla? ¡Excelente elección! Entonces, nuestra misión será... (Ej: "llevar medicinas al hospital"). Y para que el tren lleve esa "medicina", usaremos un bloquecito LEGO como si fuera la carga especial. ¿Listos para ayudar a nuestro tren a cumplir su primera gran misión de ayuda?</p>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-3">
+<h2>⚡ Actividad 3: ¡Manos a la Obra! Construyendo Rutas Solidarias ⏰ 20 minutos</h2>
+<p>¡Llegó la hora de la acción! Vamos a usar nuestra creatividad y lógica para que nuestro tren cumpla su misión de ayuda.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: ¡Conectando Nuestra Ciudad Solidaria! ⏰ 5 min (Proyectar Diapositiva 5)</h3>
+<p>Divide a los niños en grupos pequeños. Guía a los grupos para que conecten los edificios que construyeron en sesiones anteriores con las vías del tren, creando una red de transporte. Reparte los ladrillos de acción (especialmente los de "parar") y una 'carga' (un bloque LEGO) por grupo. Explica que deben crear un camino para el tren que llegue al edificio de la misión.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Muy bien, pequeños ingenieros! Ahora es el momento de poner manos a la obra. Cada equipo va a tomar sus edificios favoritos y vamos a unirlos con estas vías. Imaginen que están construyendo las calles especiales para nuestro tren de ayuda. ¡Qué emoción! Recuerden que el tren debe llegar al edificio que elegimos para nuestra misión (ej: el hospital). Aquí tienen los ladrillos mágicos de acción que le dicen al tren qué hacer, y esta es la 'carga' especial que el tren debe entregar. ¿Listos para que el tren de la ayuda comience su viaje?</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: Programando la Parada Justa ⏰ 10 min (Proyectar Diapositiva 6)</h3>
+<p>Circula entre los grupos, observando y ofreciendo apoyo. Anima a los niños a programar el tren para que se detenga en el lugar correcto (el edificio de la misión) usando el ladrillo de acción de 'parar'. Explica la importancia de la secuencia de los ladrillos.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Guau, están haciendo un trabajo espectacular! Veo cómo están pensando en cada paso. Ahora, la parte más importante: ¿qué ladrillo van a usar para que el tren se detenga justo donde necesita entregar la ayuda? ¡Eso es! ¡El ladrillo de 'parar'! Recuerden que el tren debe parar para dejar su carga importante. Piensen: ¿dónde lo ponemos para que el tren se detenga en el hospital? Si lo ponen antes, no llega. Si lo ponen después, se pasa. ¡Tenemos que darle la instrucción en el lugar correcto! ¡Ustedes son unos programadores increíbles, haciendo que nuestro tren sea un verdadero héroe!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 3: ¡Prueba y Mejora, Pequeños Ingenieros! ⏰ 5 min (Proyectar Diapositiva 7)</h3>
+<p>Una vez que los grupos hayan colocado sus vías y ladrillos de acción, anímales a probar su programa. Si el tren no se detiene correctamente, guíalos para que identifiquen el problema y hagan ajustes. Fomenta la experimentación y el ensayo y error.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Ahora viene la parte más emocionante! ¡Es hora de probar nuestro tren! ¡Vamos a ver si nuestro 'Tren de Ayuda' puede llevar su carga y detenerse justo donde lo programamos! (Observa y celebra los éxitos). ¡Genial! ¿Y si el tren se fue un poquito de largo o se detuvo antes? ¡No se preocupen! Los ingenieros de verdad siempre prueban y mejoran sus inventos. ¿Qué podemos cambiar? ¿Movemos el ladrillo de 'parar' un poquito? ¡Ustedes son muy inteligentes y van a encontrar la solución! ¡Vamos a intentarlo de nuevo hasta que nuestro tren sea el más preciso!</p>
+</div>
+</div>
+</div>
+</div>
+<div class="activity-card" id="activity-4">
+<h2>⚡ Actividad 4: ¡Misión Cumplida! El Tren de la Ayuda lo Logró ⏰ 5 minutos</h2>
+<p>Es el momento de celebrar nuestros logros y compartir cómo nuestro 'Tren de Ayuda' hizo la diferencia.</p>
+<div class="steps">
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 1: ¡Mostrando Nuestros Trenes Solidarios! ⏰ 3 min (Proyectar Diapositiva 8)</h3>
+<p>Invita a uno o dos grupos (dependiendo del tiempo) a demostrar el recorrido de su 'Tren de Ayuda' y cómo lograron que entregara su carga. Anima a que expliquen la secuencia de ladrillos que usaron y el propósito de su programa de manera simple.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡Atención, atención, equipo de campeones! ¡Llegó el momento más emocionante! ¿Quién quiere ser el primer equipo en mostrarnos cómo su 'Tren de Ayuda' cumplió su misión? ¡Bravo! ¡Miren cómo este tren fue programado para parar justo donde se necesitaba! ¿Nos pueden contar qué ladrillos mágicos usaron para que hiciera eso? ¿Y por qué era tan importante que el tren se detuviera ahí? (Ej: "El tren para aquí para dejar la comida"). ¡Felicidades, lo hicieron genial! ¡Qué buen trabajo en equipo!</p>
+</div>
+</div>
+</div>
+<div class="step-card">
+<div class="step-content">
+<h3>Paso 2: ¡Reflexionando sobre Nuestros Héroes Ferroviarios! ⏰ 2 min (Proyectar Diapositiva 9)</h3>
+<p>Concluye la sesión felicitando a los niños por su trabajo en equipo y su creatividad. Refuerza la idea de cómo la tecnología (el tren, los ladrillos de acción) puede servir para ayudar a los demás y hacer el bien en la comunidad.</p>
+</div>
+<div class="collapsible">
+<button type="button" class="collapsible-button">Diálogo Sugerido</button>
+<div class="collapsible-content">
+<p class="dialogue assistant">¡MISIÓN CUMPLIDA, EQUIPO! ¡Han hecho un trabajo espectacular convirtiendo nuestro Coding Express en un verdadero 'Tren de Ayuda Solidaria'! ¿Qué fue lo que más les gustó de esta aventura? ¿Ver cómo el tren paraba solito? ¿O ayudar a nuestra comunidad? ¡Es increíble cómo con un poquito de imaginación y estos ladrillos podemos hacer que las cosas se muevan y ayuden a nuestra comunidad! Hoy no solo aprendimos a programar, ¡sino que fuimos unos verdaderos héroes de la ayuda! ¡Son unos ingenieros y ayudantes fantásticos! ¡Un aplauso enorme para todos y un choque de cinco por su gran trabajo!</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<script src="script.js"></script>
 </body>
-
 </html>
